@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">tg-constraintLayout</string>
+    <string name="name">Павел Дуров</string>
+    <string name="send_msg_content_description">send a message</string>
+    <string name="avatar">Avatar</string>
+    <string name="lastseentimemsg">последний раз в сети \nв 11:00</string>
+    <string name="description">«Данный пользователь находится в розыске РФ в рамках уголовного дела о содействии террористической деятельности (ч. 1.1 ст. 205.1 УК РФ), возбуждённого следственными органами в июле 2026 года».</string>
+    <string name="toastmsg">Отправка сообщения</string>
+</resources>
